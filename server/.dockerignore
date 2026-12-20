@@ -1,0 +1,13 @@
+build/
+dist/
+.qtcreator/
+*.pro.user
+*.db
+*.o
+moc_*
+Makefile*
+.qmake.stash
+Dockerfile
+.dockerignore
+scripts/
+.gitignore
